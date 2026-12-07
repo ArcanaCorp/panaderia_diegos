@@ -18,8 +18,8 @@ const settingsGroups = [
             },
             {
                 icon: IconLock,
-                title: 'ContraseÃ±a',
-                description: 'Cambia tu contraseÃ±a y protege tu cuenta.',
+                title: 'Contraseña',
+                description: 'Cambia tu contraseña y protege tu cuenta.',
                 path: 'password',
             },
         ],
@@ -96,7 +96,7 @@ export default function SettingsAdmin() {
 
                             <div>
                                 <h1 className="settings__title">
-                                    ConfiguraciÃ³n
+                                    Configuración
                                 </h1>
 
                                 <p className="settings__description">
